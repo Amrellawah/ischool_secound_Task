@@ -103,16 +103,6 @@ fetchUsers()
 // ==========================
 //  9. ASYNC / AWAIT (ASYNC STYLE 2)
 // ==========================
-async function getData() {
-    try {
-        const data = await fetchUsers();
-        console.log("ASYNC OUTPUT:", data);
-    } catch (error) {
-        console.log("Error:", error);
-    }
-}
-
-getData();
 
 // ==========================
 // 10. TEST OUTPUTS
